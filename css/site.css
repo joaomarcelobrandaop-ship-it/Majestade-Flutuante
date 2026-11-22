@@ -904,3 +904,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ouro-claro);outline
 .quarto h3{font-size:clamp(23px,2.4vw,29px);color:var(--creme)}
 .quarto p{margin-top:8px;max-width:56ch;color:var(--creme-2)}
 .quarto .par{margin-top:20px}
+
+/* a cervejeira (21/11/2026) na coluna das bebidas: foto em pe, estreita */
+.foto--cervejeira{max-width:300px;margin-top:40px}
+.foto--cervejeira img{border-radius:3px}
