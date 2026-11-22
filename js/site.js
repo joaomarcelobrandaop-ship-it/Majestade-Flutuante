@@ -63,7 +63,7 @@ const CONFIG = {
    precisam entrar no aviso e na politica antes.
    ============================================================ */
 const INTEGRACOES = {
-  googleAnalytics: { ativo:false, id:"" },
+  googleAnalytics: { ativo:true, id:"G-H3YVYRFYSD" },  /* ligado 22/11/2026, conta do Joao */
   metaPixel:       { ativo:false, id:"" },
   mapa:            { ativo:false },   /* embed do Google manda o IP pra fora */
   motorDeReserva:  { ativo:false, url:"" }
