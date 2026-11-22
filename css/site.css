@@ -896,3 +896,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ouro-claro);outline
 .mosaico .foto{break-inside:avoid;margin:0 0 12px}
 .mosaico .foto img{display:block;border-radius:3px}
 @media(max-width:820px){.mosaico{columns:2;column-gap:8px}.mosaico .foto{margin-bottom:8px}}
+
+/* QUARTOS (21/11/2026): um bloco por camarote, titulo + frase + par de fotos
+   com a mesma altura (.par + fm-43/fm-34). Sem caixa, sem borda. */
+.quartos{margin-top:clamp(48px,6vw,80px)}
+.quarto + .quarto{margin-top:clamp(48px,6vw,72px)}
+.quarto h3{font-size:clamp(23px,2.4vw,29px);color:var(--creme)}
+.quarto p{margin-top:8px;max-width:56ch;color:var(--creme-2)}
+.quarto .par{margin-top:20px}
