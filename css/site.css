@@ -779,6 +779,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ouro-claro);outline
 .pacote__mais{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px)}
 .pacote__mais .lista{margin-top:12px}
 .pacote__pag{margin-top:12px;color:var(--creme-2);font-size:16px;line-height:1.55}
+.titulo + .pacote__mais{margin-top:clamp(24px,3vw,40px)}
+.pacote__mais--dois{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
 @media(max-width:900px){ .pacote__mais{grid-template-columns:1fr;gap:34px} }
 
 /* PAGINA DE PESCA */
@@ -886,6 +888,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ouro-claro);outline
 /* pesca a noite no celular: a coluna do texto e estreita; o botao desce para
    a largura toda, embaixo da foto e do texto */
 @media(max-width:699px){ .noite{align-items:end;row-gap:14px} .noite > div{display:contents} .noite > .foto{grid-column:1;grid-row:1 / 3} .noite .titulo{grid-column:2;grid-row:1;align-self:end} .noite .lead{grid-column:2;grid-row:2;align-self:start} .noite .acoes{grid-column:1 / -1;grid-row:3;margin-top:0} }
+/* 19/12/2026: a pagina de pesca ganhou um 2o paragrafo e os Instagrams aqui; no celular o texto vai para a largura toda */
+@media(max-width:699px){ .noite:has(.lead + .lead) > .foto{grid-row:1} .noite .lead:has(+ .lead){grid-column:1 / -1;grid-row:2} .noite .lead + .lead{grid-column:1 / -1;grid-row:3;margin-top:0} .noite .nota{grid-column:1 / -1;grid-row:4;text-align:left;margin-top:0} .noite .nota ~ .acoes{grid-row:5} }
+.noite .nota{margin-top:14px;text-align:left;hyphens:manual} .noite .nota .link{margin-right:14px}
 
 /* CAFE DA MANHA (21/11/2026, opcao C): mosaico em colunas. Fotos INTEIRAS,
    cada uma na propria proporcao, sem legenda e sem moldura. */

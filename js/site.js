@@ -27,7 +27,7 @@ const CONFIG = {
     fim:       "Oi! Queria reservar o Majestade. Entrada [data], saída [data], [nº] pessoas.",
     rodape:    "Oi! Queria falar com vocês sobre o flutuante.",
     dados:     "Oi! Tenho uma pergunta sobre os meus dados no site do Majestade.",
-    pacote:    "Oi! Vi no site o pacote fechado de pesca: 4 noites e 3 dias de pesca, R$ 3.500 por pessoa para grupo de 16. Somos [nº] pessoas e queremos ir a partir de [data].",
+    pacote:    "Oi! Vi no site o pacote fechado de pesca: 4 noites e 3 dias de pesca, R$ 3.500 por pessoa, de domingo a quinta. Somos [nº] pessoas e queremos ir a partir de [data].",
     /* 18/11/2026: evento e pesca a noite. O que o site ainda nao sabe
        responder (tipos de evento, lotacao, valor, decoracao, horario da
        pesca a noite) vai como pergunta: o Fabio responde. */
@@ -81,9 +81,9 @@ const INTEGRACOES = {
    verdade.
    ============================================================ */
 const ITENS = {
-  pt: { i1: "camarote para uma pessoa", i2: "camarote com 2 pessoas", i3: "camarote com 3 pessoas", i46: "camarote com 4, 5 ou 6 pessoas" },
-  en: { i1: "a cabin for one person", i2: "a cabin for 2 people", i3: "a cabin for 3 people", i46: "a cabin for 4, 5 or 6 people" },
-  es: { i1: "camarote para una persona", i2: "camarote para 2 personas", i3: "camarote para 3 personas", i46: "camarote para 4, 5 o 6 personas" }
+  pt: { i1: "camarote para uma pessoa", i2: "camarote com 2 pessoas", i3: "camarote com 3 pessoas", i46: "camarote com 4 pessoas" },
+  en: { i1: "a cabin for one person", i2: "a cabin for 2 people", i3: "a cabin for 3 people", i46: "a cabin for 4 people" },
+  es: { i1: "camarote para una persona", i2: "camarote para 2 personas", i3: "camarote para 3 personas", i46: "camarote para 4 personas" }
 };
 
 const MESES = {
@@ -132,7 +132,7 @@ const I18N = {
       fim:       "Hi! I'd like to book Majestade. Check-in [date], check-out [date], [number] people.",
       rodape:    "Hi! I'd like to talk to you about the floating hotel.",
       dados:     "Hi! I have a question about my data on the Majestade website.",
-      pacote:    "Hi! I saw on the website the all-inclusive fishing package: 4 nights and 3 days of fishing, R$ 3,500 per person for a group of 16. We are [number] people and would like to go from [date].",
+      pacote:    "Hi! I saw on the website the all-inclusive fishing package: 4 nights and 3 days of fishing, R$ 3,500 per person, Sunday to Thursday. We are [number] people and would like to go from [date].",
       evento:    "Hi! I saw on the website that Majestade hosts events. I'd like to celebrate [what], with [number] people, on [date]. How does it work and what is the price?",
       decoracao: "Hi! I saw the party photos on the Majestade website. What is included in the decoration for an event, and what should we bring?",
       noite:     "Hi! I saw night fishing on the website. How does it work, at what time, and is it part of the package?"
@@ -150,7 +150,7 @@ const I18N = {
       fim:       "¡Hola! Quiero reservar el Majestade. Entrada [fecha], salida [fecha], [nº] personas.",
       rodape:    "¡Hola! Quería hablar con ustedes sobre el hotel flotante.",
       dados:     "¡Hola! Tengo una pregunta sobre mis datos en el sitio del Majestade.",
-      pacote:    "¡Hola! Vi en el sitio el paquete cerrado de pesca: 4 noches y 3 días de pesca, R$ 3.500 por persona para grupo de 16. Somos [nº] personas y queremos ir a partir del [fecha].",
+      pacote:    "¡Hola! Vi en el sitio el paquete cerrado de pesca: 4 noches y 3 días de pesca, R$ 3.500 por persona, de domingo a jueves. Somos [nº] personas y queremos ir a partir del [fecha].",
       evento:    "¡Hola! Vi en el sitio que el Majestade recibe eventos. Quiero celebrar [qué], con [nº] personas, el [fecha]. ¿Cómo funciona y cuál es el precio?",
       decoracao: "¡Hola! Vi en el sitio las fotos de la fiesta en la terraza del Majestade. ¿Qué incluye la decoración de un evento y qué llevamos nosotros?",
       noite:     "¡Hola! Vi en el sitio la pesca nocturna. ¿Cómo funciona, en qué horario, y entra en el paquete?"
